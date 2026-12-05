@@ -1,0 +1,30 @@
+/* Podori Radio — Google Cast Styled Media Receiver görünümü.
+   Görseller https://pixtorygame.github.io/podori-radio-cast/ altında (tam adresler). */
+.background {
+  background: #123259;
+}
+.logo {
+  background-image: url(https://pixtorygame.github.io/podori-radio-cast/logo.png);
+}
+.splash {
+  background-image: url(https://pixtorygame.github.io/podori-radio-cast/splash.png);
+}
+.progressBar {
+  background-color: #FF9B24;
+}
+.watermark {
+  background-image: url(https://pixtorygame.github.io/podori-radio-cast/watermark.png);
+  background-size: 47px 48px;
+}
+
+/* Yeni Cast oynatıcısı (CAF) değişkenleri: yeni cihazlarda (Google TV) çalma
+   ekranı bu oynatıcıyla çizilir ve yukarıdaki .progressBar/.watermark'ı yok
+   sayar. Hazır alıcı için resmi olarak belgelenmemiş ama Podori'de TV'de çalıştı. */
+body {
+  --playback-logo-image: url(https://pixtorygame.github.io/podori-radio-cast/playback-logo.png);
+}
+cast-media-player {
+  --progress-color: #FF9B24;
+  --watermark-image: url(https://pixtorygame.github.io/podori-radio-cast/watermark.png);
+  --watermark-size: 47px 48px;
+}

@@ -1,0 +1,36 @@
+/* Podori — Google Cast Styled Media Receiver görünümü.
+   Görseller pixtorygame.github.io/podori-cast/ altında (tam adresler). */
+.background {
+  background: #2A1259;
+}
+.logo {
+  background-image: url(https://pixtorygame.github.io/podori-cast/logo.png);
+}
+.splash {
+  background-image: url(https://pixtorygame.github.io/podori-cast/splash.png);
+}
+.progressBar {
+  background-color: #FF9B24;
+}
+.watermark {
+  background-image: url(https://pixtorygame.github.io/podori-cast/watermark.png);
+  background-size: 47px 48px;
+}
+
+/* Yeni Cast oynatıcısı (CAF) değişkenleri. Yeni cihazlarda (ör. Google TV)
+   çalma ekranı bu oynatıcıyla çizilir ve yukarıdaki .progressBar / .watermark
+   sınıflarını yok sayar; sol üstte de konsoldaki uygulama ikonu görünür.
+   Resmi olarak özel alıcılar için belgelenmiş: hazır alıcı (SMR) tanımazsa
+   etkisiz kalır, yukarıdaki kurallar aynen geçerlidir. */
+body {
+  /* Çalarken sol üst köşedeki logo (kuş + podori yazısı). TV'de denendi:
+     logo SABİT YÜKSEKLİKTE çiziliyor, genişlik serbest (daha dar görsel
+     büyümedi). Bu yüzden kuş aynı kalır; "podori" yazısı büyütüldü
+     (playback-logo-3, ~3:1). */
+  --playback-logo-image: url(https://pixtorygame.github.io/podori-cast/playback-logo-3.png);
+}
+cast-media-player {
+  --progress-color: #FF9B24;
+  --watermark-image: url(https://pixtorygame.github.io/podori-cast/watermark.png);
+  --watermark-size: 47px 48px;
+}

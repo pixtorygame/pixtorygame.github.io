@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mors Kodu Çözücü: Sesten Yazıya, Ücretsiz | Pixtory Game</title>
+    <link rel="stylesheet" href="../css/styles.pure.css?v=8">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Ücretsiz mors kodu çözücü. Mikrofondan ya da ses dosyasından gelen Mors sinyalini tarayıcında anında yazıya çevirir. Kurulum gerekmez.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://pixtorygame.github.io/tr/mors-kodu-cozucu.html">
+    <link rel="alternate" hreflang="en" href="https://pixtorygame.github.io/morse-code-decoder.html">
+    <link rel="alternate" hreflang="tr" href="https://pixtorygame.github.io/tr/mors-kodu-cozucu.html">
+    <link rel="alternate" hreflang="x-default" href="https://pixtorygame.github.io/morse-code-decoder.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <meta property="og:url" content="https://pixtorygame.github.io/tr/mors-kodu-cozucu.html">
+    <meta property="og:title" content="Mors Kodu Çözücü: Sesten Yazıya, Ücretsiz">
+    <meta property="og:description" content="Ücretsiz mors kodu çözücü. Mikrofondan ya da ses dosyasından gelen Mors sinyalini tarayıcında anında yazıya çevirir. Kurulum gerekmez.">
+    <meta property="og:image" content="https://pixtorygame.github.io/img/tr/ditdah-carousel.webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/morse-decoder.css?v=1">
+</head>
+
+<body>
+	<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark mb-0">
+		<a class="navbar-brand" href="./">
+			<img src="../img/pixtory-logo2.webp" width="109" height="48" alt="Logo">
+		</a>
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+			aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü aç">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarCollapse">
+			<ul class="navbar-nav me-auto mb-2 mb-md-0">
+				<li class="nav-item active">
+					<a class="nav-link active" href="./" title="Ana Sayfa">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Ana Sayfa</span>
+            		</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="./#games" title="Oyunlar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Oyunlar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="./#apps" title="Uygulamalar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Uygulamalar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="videos.html" title="Videolar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Videolar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="hakkimizda.html" title="Hakkımızda">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Hakkımızda</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="navbar-nav">
+				<li class="nav-item">
+					<a class="nav-link nav-lang" href="../morse-code-decoder.html" hreflang="en" lang="en" title="This page in English">English</a>
+				</li>
+			</ul>
+		</div>
+	</nav>
+
+	<main>
+
+	<div class="app-card">
+		<h1 class="card-title">Mors Kodu Çözücü</h1>
+	</div>
+	<div class="card">
+		<div class="card-body">
+			<p class="p-center">Mikrofondan ya da ses dosyasından gelen Mors sinyalini yazıya çevir.</p>
+			<div class="decoder">
+			    <div class="main-mode-tabs">
+			        <button class="main-tab-btn active" data-main-tab="autoTabPane">Mikrofon (Otomatik)</button>
+			        <button class="main-tab-btn" data-main-tab="liveTabPane">Mikrofon (Elle)</button>
+			        <button class="main-tab-btn" data-main-tab="fileTabPane">Ses Dosyası</button>
+			    </div>
+
+			    <div class="main-tab-pane active" id="autoTabPane">
+			        <div class="mode-info-banner">
+			            <span class="info-icon">⚡</span>
+			            <span>Düğmeye bas ve Mors sinyalini mikrofonunun yakınında çal. İlk 5 saniyede ton ve hız bulunur, sonra yazı çözüldükçe görünür.</span>
+			        </div>
+
+			        <div class="actions-container" style="margin-top: 10px;">
+			            <div class="mic-btn-wrapper" id="autoMicWrapper">
+			                <div class="pulse-ring"></div>
+			                <button class="btn btn-mic" id="autoMicBtn">
+			                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v1a7 7 0 0 1-14 0v-1"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+			                    <span id="autoMicBtnText">Dinlemeye Başla</span>
+			                </button>
+			            </div>
+			        </div>
+			    </div>
+
+			    <div class="main-tab-pane" id="liveTabPane">
+			        <div class="mode-info-banner">
+			            <span class="info-icon">💡</span>
+			            <span>Otomatik yanlış çözüyorsa bunu kullan. Ayarları açıp ton ve hızı kendin gir ya da sayfanın ölçmesini iste.</span>
+			        </div>
+
+			        <div class="calibration-wrapper">
+			            <button class="calibration-toggle-btn" id="calibToggleBtn">
+			                <span>⚙️ Ayarlar</span>
+			                <span id="toggleArrow">▼</span>
+			            </button>
+			            <div class="calibration-content" id="calibContent">
+			                <div class="settings-top-desc">
+			                    Kaydırıcıları sinyale göre ayarla ya da aşağıdaki Sinyali Ölç düğmesini kullan.
+			                </div>
+
+			                <div class="settings-grid">
+			                    <div class="control-group">
+			                        <div class="control-header">
+			                            <label for="freqRange">Ton: <span id="freqVal">600 Hz</span></label>
+			                            <button class="reset-text-btn" id="resetFreqBtn">Sıfırla</button>
+			                        </div>
+			                        <input type="range" id="freqRange" min="400" max="1000" value="600" step="10">
+			                    </div>
+			                    <div class="control-group">
+			                        <div class="control-header">
+			                            <label for="wpmRange">Hız: <span id="wpmVal">15 WPM</span></label>
+			                            <button class="reset-text-btn" id="resetWpmBtn">Sıfırla</button>
+			                        </div>
+			                        <input type="range" id="wpmRange" min="5" max="40" value="15" step="1">
+			                    </div>
+			                    <div class="control-group">
+			                        <div class="control-header">
+			                            <label for="thresholdRange">Gürültü eşiği: <span id="thresholdVal">0.012</span></label>
+			                            <button class="reset-text-btn" id="resetThresholdBtn">Sıfırla</button>
+			                        </div>
+			                        <input type="range" id="thresholdRange" min="0.002" max="0.050" value="0.012" step="0.001">
+                        
+			                        <label class="checkbox-group">
+			                            <input type="checkbox" id="adaptiveThresholdCheck" checked> Gürültü eşiğini otomatik ayarla
+			                        </label>
+			                    </div>
+			                </div>
+
+			                <div class="calibration-section-title">Otomatik Ölç</div>
+
+			                <div style="display: flex; flex-direction: column; gap: 6px; width: 100%; align-items: center; text-align: center;">
+			                    <div style="display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 300px; text-align: left;">
+			                        <label for="calibDurationRange" style="font-size: 0.85rem; color: var(--text-sub);">Dinleme süresi: <span id="calibDurationVal" style="color: #f59a4d; font-weight: bold;">5 sn</span></label>
+			                        <input type="range" id="calibDurationRange" min="3" max="20" value="5" step="1">
+			                    </div>
+			                    <div class="calib-btn-wrapper" id="calibWrapper">
+			                        <div class="pulse-ring"></div>
+			                        <button class="btn-calibrate" id="calibrateMicBtn">
+			                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v1a7 7 0 0 1-14 0v-1"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+			                            <span id="calibBtnText">Sinyali Ölç</span>
+			                        </button>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+
+			        <div class="actions-container" style="margin-top: 10px;">
+			            <div class="mic-btn-wrapper" id="micWrapper">
+			                <div class="pulse-ring"></div>
+			                <button class="btn btn-mic" id="micBtn">
+			                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v1a7 7 0 0 1-14 0v-1"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+			                    <span id="micBtnText">Dinlemeye Başla</span>
+			                </button>
+			            </div>
+			        </div>
+			    </div>
+
+			    <div class="main-tab-pane" id="fileTabPane">
+			        <div class="vertical-group" style="padding: 10px 0;">
+			            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+			                <button class="btn btn-file" id="fileBtn">
+			                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+			                    Dosya Seç
+			                </button>
+			                <button class="btn btn-play" id="playFileBtn" disabled>
+			                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+			                    Çal ve Çöz
+			                </button>
+			            </div>
+			            <div class="file-info-text" id="playbackFileInfo">Dosya seçilmedi</div>
+			            <input type="file" id="wavInput" accept=".wav,.mp3,.m4a,.ogg,.flac,.aac,.webm,audio/*">
+			        </div>
+			    </div>
+
+			    <div style="margin-top: 15px;"></div>
+
+			    <div class="meter-container">
+			        <div class="meter-label-row">
+			            <span>Sinyal düzeyi</span>
+			            <span id="levelValue">0%</span>
+			        </div>
+			        <div class="meter-bar-bg">
+			            <div class="threshold-line" id="thresholdMarker" style="left: 12%;"></div>
+			            <div class="meter-bar-fill" id="meterFill"></div>
+			        </div>
+			    </div>
+
+			    <div class="section-block">
+			        <div class="section-title">Çözülen Mors Kodu</div>
+			        <div class="live-morse-display" id="liveMorseContainer">
+			            <div class="signal-indicator" id="signalDisplay"></div>
+			        </div>
+			    </div>
+
+			    <div class="section-block">
+			        <div class="section-title">Çözülen Metin</div>
+			        <div class="display-area">
+			            <div class="display-header">
+			                <button class="icon-btn" id="copyBtn" title="Metni kopyala">
+			                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+			                </button>
+			                <button class="icon-btn delete-btn" id="clearBtn" title="Metni temizle">
+			                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+			                </button>
+			            </div>
+			            <div class="text-output" id="textDisplay"></div>
+			        </div>
+			    </div>
+
+			    <div class="status-bar">
+			        <span id="statusText">Durum: Hazır</span>
+			        <span id="timingInfo">Nokta: 80 ms | Çizgi: 240 ms</span>
+			    </div>
+			</div>
+			<hr>
+			<div class="container">
+				<div class="row valign">
+					<div class="col-md-4">
+						<a href="ditdah.html" class="btn" role="button" title="DitDah sayfasına git">
+							<div class="card game-card">
+								<img class="card-img-top" src="../img/tr/ditdah-game-small.webp" width="450" height="450" alt="DitDah uygulaması" loading="lazy">
+							</div>
+						</a>
+						<div class="center">
+							<a href="https://play.google.com/store/apps/details?id=com.pixtory.ditdah&amp;hl=tr&amp;referrer=utm_source%3Dpixtorygame.github.io%26utm_medium%3Dmorse-code-decoder" title="DitDah'ı Google Play'den indir">
+								<img src="../img/tr/google-play-store.webp" alt="DitDah'ı Google Play'den indir" width="150" height="45">
+							</a>
+						</div>
+						<br>
+					</div>
+					<div class="col-md-8">
+						<h2>Mors alfabesini kendin öğren</h2>
+						<p>
+							DitDah, Mors alfabesini günde beş dakikada öğretir. Telgraf tuşuna bas, kulağını eğit ve gerçek kelimelere kadar ilerle. Metni Mors koduna çeviren bir çevirmen ve bir ses çözücü de içinde.
+						</p>
+						<p>
+							<a href="ditdah.html" title="DitDah: Mors Alfabesini Öğren" style="color: #f59a4d;">DitDah hakkında daha fazlası</a>
+						</p>
+					</div>
+				</div>
+			</div>
+			<hr>
+			<h2>Mors kodu sesten nasıl çözülür?</h2>
+			<p>Dinlemeye Başla düğmesine bas ve sinyali mikrofonunun yakınında çal. Çözücü beş saniye dinleyip tonu ve hızı bulur, sonra yazıyı geldikçe gösterir. Elinde bir kayıt varsa Ses Dosyası sekmesini aç ve dosyayı seç.</p>
+			<h3>Yazı yanlış çıkıyorsa ne yapmalıyım?</h3>
+			<p>Ses kaynağına yaklaş ve arka plandaki gürültüyü azalt. Mikrofon (Elle) sekmesinde ton ve hızı kendin ayarlayabilir ya da yeniden ölçtürebilirsin.</p>
+			<h3>Yazıyı Mors koduna çevirebilir miyim?</h3>
+			<p>Evet, <a href="mors-kodu-cevirici.html" title="Mors Kodu Çevirici" style="color: #f59a4d;">Mors kodu çeviricimizle</a>. Yazdığın nokta ve çizgileri de metne çevirir.</p>
+			<h3>Sesim bir yere gönderiliyor mu?</h3>
+			<p>Hayır. Ses tarayıcının içinde işlenir ve cihazından hiç çıkmaz.</p>
+			<h3>Hangi harfleri çözer?</h3>
+			<p>Uluslararası Mors alfabesindeki 26 harfi, rakamları ve sık kullanılan noktalama işaretlerini çözer. Ç, Ğ, İ, Ö, Ş ve Ü bu alfabede olmadığı için çıkmaz. Bütün harflerin karşılığını <a href="ditdah.html" title="DitDah: Mors Alfabesini Öğren" style="color: #f59a4d;">Mors alfabesi tablosunda</a> bulabilirsin.</p>
+			<hr><br>
+
+				<div class="social-share">
+					<ul>
+						<li>
+							<a href="https://www.facebook.com/sharer.php?u=https://pixtorygame.github.io/tr/mors-kodu-cozucu.html"
+								title="Facebook" class="fab fa-facebook-f"></a>
+						</li>
+						<li>
+							<a href="https://twitter.com/intent/tweet?url=https://pixtorygame.github.io/tr/mors-kodu-cozucu.html&amp;text=Mors%20Kodu%20%C3%87%C3%B6z%C3%BCc%C3%BC"
+								title="X" class="fab fa-x">
+								<svg width="22" height="22" viewBox="0 0 300 300" version="1.1"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M178.57 127.15 290.27 0h-26.46l-97.03 110.38L89.34 0H0l117.13 166.93L0 300.25h26.46l102.4-116.59 81.8 116.59h89.34M36.01 19.54H76.66l187.13 262.13h-40.66" />
+								</svg>
+							</a>
+						</li>
+						<li>
+							<a href="https://api.whatsapp.com/send?text=https://pixtorygame.github.io/tr/mors-kodu-cozucu.html"
+								data-action="share/whatsapp/share" title="Whatsapp" class="fab fa-whatsapp"></a>
+						</li>
+						<li>
+							<a href="mailto:?subject=Mors%20Kodu%20%C3%87%C3%B6z%C3%BCc%C3%BC&amp;body=https://pixtorygame.github.io/tr/mors-kodu-cozucu.html"
+								title="E-posta" class="fas fa-envelope"></a>
+						</li>
+					</ul>
+				</div>
+
+		</div>
+	</div>
+
+	<script src="../js/morse-decoder.js?v=1"></script>
+
+	<a rel="me" class="invisible-item" href="https://techhub.social/@pixtorygame">Mastodon</a>
+	</main>
+
+	<footer class="site-footer">
+		<div class="site-footer-cols">
+			<div>
+				<h2>Oyunlar</h2>
+				<ul>
+					<li><a href="ditdah.html">DitDah: Mors Alfabesini Öğren</a></li>
+					<li><a href="fibonacci.html">Fibonacci Sayı Bulmacası</a></li>
+					<li><a href="letterring.html">Harf Çemberi Bulmaca Oyunu</a></li>
+					<li><a href="wordup.html">Word Up: Kelime Bulmaca</a></li>
+					<li><a href="pixtory.html">Pixtory Resimli Kelime Bulmaca</a></li>
+					<li><a href="abacus.html">Abacus: Matematik Bulmacaları</a></li>
+					<li><a href="pushori.html">Pushori: Meyve Bulmacası</a></li>
+					<li><a href="colormines.html">Color Mines: Mantık Bulmacası</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Uygulamalar ve Araçlar</h2>
+				<ul>
+					<li><a href="podori.html">Podori: Podcast Oynatıcı</a></li>
+					<li><a href="podori-radio.html">Podori Radio: İnternet Radyosu</a></li>
+					<li><a href="pegtone.html">Pegtone: Gitar Akort ve Akor</a></li>
+					<li><a href="mors-kodu-cozucu.html">Mors Kodu Çözücü</a></li>
+					<li><a href="mors-kodu-cevirici.html">Mors Kodu Çevirici</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Pixtory Game</h2>
+				<ul>
+					<li><a href="hakkimizda.html">Hakkımızda</a></li>
+					<li><a href="videos.html">Videolar</a></li>
+					<li><a href="mailto:pixtorygame@gmail.com">Bize yazın</a></li>
+					<li><a href="https://play.google.com/store/apps/dev?id=8052767247104970847">Google Play</a></li>
+					<li><a href="https://www.youtube.com/@PixtoryGame">YouTube</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Yasal</h2>
+				<ul>
+					<li><a href="../privacy-policy.html">Gizlilik Politikası</a></li>
+					<li><a href="../terms-of-service.html">Kullanım Koşulları</a></li>
+					<li><a href="../sitemap.html">Site Haritası</a></li>
+				</ul>
+			</div>
+		</div>
+	</footer>
+
+	<script src="../js/bootstrap.min.js" defer></script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-R8KW4MQWL6"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+
+		gtag('config', 'G-R8KW4MQWL6');
+	</script>
+	<!-- Google tag (gtag.js) -->
+</body>
+
+</html>

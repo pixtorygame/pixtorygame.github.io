@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mors Kodu Çevirici: Yazıdan Morsa, Morstan Yazıya | Pixtory Game</title>
+    <link rel="stylesheet" href="../css/styles.pure.css?v=8">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Ücretsiz mors kodu çevirici. Yazını Mors koduna, nokta ve çizgileri yazıya çevir. Sonucu sesli dinle, hızını ve tonunu ayarla.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://pixtorygame.github.io/tr/mors-kodu-cevirici.html">
+    <link rel="alternate" hreflang="en" href="https://pixtorygame.github.io/morse-code-translator.html">
+    <link rel="alternate" hreflang="tr" href="https://pixtorygame.github.io/tr/mors-kodu-cevirici.html">
+    <link rel="alternate" hreflang="x-default" href="https://pixtorygame.github.io/morse-code-translator.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <meta property="og:url" content="https://pixtorygame.github.io/tr/mors-kodu-cevirici.html">
+    <meta property="og:title" content="Mors Kodu Çevirici: Yazıdan Morsa, Morstan Yazıya">
+    <meta property="og:description" content="Ücretsiz mors kodu çevirici. Yazını Mors koduna, nokta ve çizgileri yazıya çevir. Sonucu sesli dinle, hızını ve tonunu ayarla.">
+    <meta property="og:image" content="https://pixtorygame.github.io/img/tr/ditdah-carousel.webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/morse-decoder.css?v=1">
+    <link rel="stylesheet" href="../css/morse-translator.css?v=1">
+</head>
+
+<body>
+	<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark mb-0">
+		<a class="navbar-brand" href="./">
+			<img src="../img/pixtory-logo2.webp" width="109" height="48" alt="Logo">
+		</a>
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+			aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü aç">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarCollapse">
+			<ul class="navbar-nav me-auto mb-2 mb-md-0">
+				<li class="nav-item active">
+					<a class="nav-link active" href="./" title="Ana Sayfa">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Ana Sayfa</span>
+            		</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="./#games" title="Oyunlar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Oyunlar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="./#apps" title="Uygulamalar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Uygulamalar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="videos.html" title="Videolar">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Videolar</span>
+					</a>
+				</li>
+				<li class="nav-item active">
+					<a class="nav-link active" href="hakkimizda.html" title="Hakkımızda">
+						<span data-bs-toggle="collapse" data-bs-target="#navbarCollapse">Hakkımızda</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="navbar-nav">
+				<li class="nav-item">
+					<a class="nav-link nav-lang" href="../morse-code-translator.html" hreflang="en" lang="en" title="This page in English">English</a>
+				</li>
+			</ul>
+		</div>
+	</nav>
+
+	<main>
+
+	<div class="app-card">
+		<h1 class="card-title">Mors Kodu Çevirici</h1>
+	</div>
+	<div class="card">
+		<div class="card-body">
+			<p class="p-center">Kutulardan birine yaz, diğeri sen yazdıkça değişir.</p>
+			<div class="decoder translator">
+			    <div class="section-block">
+			        <div class="field-head">
+			            <label for="textField">Metin</label>
+			            <div class="field-tools">
+			                <button class="icon-btn" type="button" data-copy="textField" title="Metni kopyala" aria-label="Metni kopyala"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+			                <button class="icon-btn delete-btn" type="button" id="clearBtn" title="İkisini de temizle" aria-label="İkisini de temizle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
+			            </div>
+			        </div>
+			        <textarea id="textField" rows="3" placeholder="Metnini buraya yaz" autocomplete="off">SOS</textarea>
+			        <div class="note" id="textNote" aria-live="polite"></div>
+			    </div>
+			    <div class="section-block">
+			        <div class="field-head">
+			            <label for="morseField">Mors kodu</label>
+			            <div class="field-tools">
+			                <button class="icon-btn" type="button" data-copy="morseField" title="Mors kodunu kopyala" aria-label="Mors kodunu kopyala"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+			            </div>
+			        </div>
+			        <textarea id="morseField" rows="3" placeholder="Ya da nokta ve çizgileri buraya yaz" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">... --- ...</textarea>
+			        <div class="key-row">
+			            <button type="button" data-key=".">Nokta</button>
+			            <button type="button" data-key="-">Çizgi</button>
+			            <button type="button" data-key=" ">Harf arası</button>
+			            <button type="button" data-key=" / ">Kelime arası</button>
+			            <button type="button" data-key="back">Sil</button>
+			        </div>
+			        <div class="note" id="morseNote" aria-live="polite"></div>
+			    </div>
+			    <div class="settings-grid sound-settings">
+			        <div class="control-group">
+			            <label for="speedRange">Hız: <span id="speedVal">15 WPM</span></label>
+			            <input type="range" id="speedRange" min="5" max="40" value="15" step="1" autocomplete="off">
+			        </div>
+			        <div class="control-group">
+			            <label for="toneRange">Ton: <span id="toneVal">600 Hz</span></label>
+			            <input type="range" id="toneRange" min="400" max="1000" value="600" step="10" autocomplete="off">
+			        </div>
+			    </div>
+			    <div class="actions-container">
+			        <button class="btn" id="playBtn" type="button"><span id="playText">Sesi Çal</span></button>
+			    </div>
+			    <div class="note center" id="copyStatus" aria-live="polite"></div>
+			</div>
+			<hr>
+			<div class="container">
+				<div class="row valign">
+					<div class="col-md-4">
+						<a href="ditdah.html" class="btn" role="button" title="DitDah sayfasına git">
+							<div class="card game-card">
+								<img class="card-img-top" src="../img/tr/ditdah-game-small.webp" width="450" height="450" alt="DitDah uygulaması" loading="lazy">
+							</div>
+						</a>
+						<div class="center">
+							<a href="https://play.google.com/store/apps/details?id=com.pixtory.ditdah&amp;hl=tr&amp;referrer=utm_source%3Dpixtorygame.github.io%26utm_medium%3Dmorse-code-translator" title="DitDah'ı Google Play'den indir">
+								<img src="../img/tr/google-play-store.webp" alt="DitDah'ı Google Play'den indir" width="150" height="45">
+							</a>
+						</div>
+						<br>
+					</div>
+					<div class="col-md-8">
+						<h2>Mors alfabesini kendin öğren</h2>
+						<p>
+							DitDah, Mors alfabesini günde beş dakikada öğretir. Telgraf tuşuna bas, kulağını eğit ve gerçek kelimelere kadar ilerle. Metni Mors koduna çeviren bir çevirmen ve bir ses çözücü de içinde.
+						</p>
+						<p>
+							<a href="ditdah.html" title="DitDah: Mors Alfabesini Öğren" style="color: #f59a4d;">DitDah hakkında daha fazlası</a>
+						</p>
+					</div>
+				</div>
+			</div>
+			<hr>
+			<h2>Yazı Mors koduna nasıl çevrilir?</h2>
+			<p>Mesajını Metin kutusuna yaz, nokta ve çizgiler altında görünür. Dinlemek için Sesi Çal düğmesine bas. Tersini yapmak için Mors kodunu ikinci kutuya yaz ya da yapıştır.</p>
+			<h3>Boşlukları nasıl yazmalıyım?</h3>
+			<p>Harflerin arasına bir boşluk, kelimelerin arasına eğik çizgi (/) koy. Örneğin NE VAR şöyle yazılır: <span class="morse">-. . / ...- .- .-.</span></p>
+			<h3>SOS ve sık kullanılan mesajlar Mors kodunda nasıl yazılır?</h3>
+			<ul>
+				<li><b>SOS</b>: <span class="morse">... --- ...</span></li>
+				<li><b>MERHABA</b>: <span class="morse">-- . .-. .... .- -... .-</span></li>
+				<li><b>SENİ SEVİYORUM</b>: <span class="morse">... . -. .. / ... . ...- .. -.-- --- .-. ..- --</span></li>
+				<li><b>TEŞEKKÜRLER</b>: <span class="morse">- . ... . -.- -.- ..- .-. .-.. . .-.</span></li>
+			</ul>
+			<p>Telsizde SOS, harflerin arasında boşluk bırakılmadan tek bir işaret gibi gönderilir.</p>
+			<h3>Ç, Ğ, Ş gibi Türkçe harfler nasıl çevriliyor?</h3>
+			<p>Uluslararası Mors alfabesinde 26 harf vardır. Bu yüzden Ç yerine C, Ğ yerine G, İ yerine I, Ö yerine O, Ş yerine S, Ü yerine U kullanılır. Bütün harfleri <a href="ditdah.html" title="DitDah: Mors Alfabesini Öğren" style="color: #f59a4d;">Mors alfabesi tablosunda</a> görebilirsin.</p>
+			<h3>Mors kodunu sesten çevirebilir miyim?</h3>
+			<p>Evet. <a href="mors-kodu-cozucu.html" title="Mors Kodu Çözücü" style="color: #f59a4d;">Mors kodu çözücümüz</a> mikrofonundan dinler ya da ses dosyasını okur ve yazıyı gösterir.</p>
+			<h3>WPM ne demek?</h3>
+			<p>Dakikadaki kelime sayısı demektir, Mors kodunun hızı böyle ölçülür. Yeni başlıyorsan önce düşük hızda dinlemek daha kolay gelir.</p>
+			<hr><br>
+
+				<div class="social-share">
+					<ul>
+						<li>
+							<a href="https://www.facebook.com/sharer.php?u=https://pixtorygame.github.io/tr/mors-kodu-cevirici.html"
+								title="Facebook" class="fab fa-facebook-f"></a>
+						</li>
+						<li>
+							<a href="https://twitter.com/intent/tweet?url=https://pixtorygame.github.io/tr/mors-kodu-cevirici.html&amp;text=Mors%20Kodu%20%C3%87evirici"
+								title="X" class="fab fa-x">
+								<svg width="22" height="22" viewBox="0 0 300 300" version="1.1"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M178.57 127.15 290.27 0h-26.46l-97.03 110.38L89.34 0H0l117.13 166.93L0 300.25h26.46l102.4-116.59 81.8 116.59h89.34M36.01 19.54H76.66l187.13 262.13h-40.66" />
+								</svg>
+							</a>
+						</li>
+						<li>
+							<a href="https://api.whatsapp.com/send?text=https://pixtorygame.github.io/tr/mors-kodu-cevirici.html"
+								data-action="share/whatsapp/share" title="Whatsapp" class="fab fa-whatsapp"></a>
+						</li>
+						<li>
+							<a href="mailto:?subject=Mors%20Kodu%20%C3%87evirici&amp;body=https://pixtorygame.github.io/tr/mors-kodu-cevirici.html"
+								title="E-posta" class="fas fa-envelope"></a>
+						</li>
+					</ul>
+				</div>
+
+		</div>
+	</div>
+
+	<script src="../js/morse-translator.js?v=1"></script>
+
+	<a rel="me" class="invisible-item" href="https://techhub.social/@pixtorygame">Mastodon</a>
+	</main>
+
+	<footer class="site-footer">
+		<div class="site-footer-cols">
+			<div>
+				<h2>Oyunlar</h2>
+				<ul>
+					<li><a href="ditdah.html">DitDah: Mors Alfabesini Öğren</a></li>
+					<li><a href="fibonacci.html">Fibonacci Sayı Bulmacası</a></li>
+					<li><a href="letterring.html">Harf Çemberi Bulmaca Oyunu</a></li>
+					<li><a href="wordup.html">Word Up: Kelime Bulmaca</a></li>
+					<li><a href="pixtory.html">Pixtory Resimli Kelime Bulmaca</a></li>
+					<li><a href="abacus.html">Abacus: Matematik Bulmacaları</a></li>
+					<li><a href="pushori.html">Pushori: Meyve Bulmacası</a></li>
+					<li><a href="colormines.html">Color Mines: Mantık Bulmacası</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Uygulamalar ve Araçlar</h2>
+				<ul>
+					<li><a href="podori.html">Podori: Podcast Oynatıcı</a></li>
+					<li><a href="podori-radio.html">Podori Radio: İnternet Radyosu</a></li>
+					<li><a href="pegtone.html">Pegtone: Gitar Akort ve Akor</a></li>
+					<li><a href="mors-kodu-cozucu.html">Mors Kodu Çözücü</a></li>
+					<li><a href="mors-kodu-cevirici.html">Mors Kodu Çevirici</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Pixtory Game</h2>
+				<ul>
+					<li><a href="hakkimizda.html">Hakkımızda</a></li>
+					<li><a href="videos.html">Videolar</a></li>
+					<li><a href="mailto:pixtorygame@gmail.com">Bize yazın</a></li>
+					<li><a href="https://play.google.com/store/apps/dev?id=8052767247104970847">Google Play</a></li>
+					<li><a href="https://www.youtube.com/@PixtoryGame">YouTube</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2>Yasal</h2>
+				<ul>
+					<li><a href="../privacy-policy.html">Gizlilik Politikası</a></li>
+					<li><a href="../terms-of-service.html">Kullanım Koşulları</a></li>
+					<li><a href="../sitemap.html">Site Haritası</a></li>
+				</ul>
+			</div>
+		</div>
+	</footer>
+
+	<script src="../js/bootstrap.min.js" defer></script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-R8KW4MQWL6"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+
+		gtag('config', 'G-R8KW4MQWL6');
+	</script>
+	<!-- Google tag (gtag.js) -->
+</body>
+
+</html>

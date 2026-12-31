@@ -1,0 +1,87 @@
+/* The Morse code translator pages; loaded after morse-decoder.css */
+.translator .field-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.translator .field-head label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+    padding-left: 4px;
+}
+
+.translator .field-tools {
+    display: flex;
+    gap: 8px;
+}
+
+.translator textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px 16px;
+    background: #141414;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    color: var(--text-main);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+.translator #morseField {
+    font-family: ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+
+.translator textarea::placeholder {
+    color: #8a8d93;
+}
+
+.translator textarea:focus-visible,
+.translator button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.translator .note {
+    min-height: 1.4em;
+    padding-left: 4px;
+    font-size: 0.85rem;
+    color: #f59a4d;
+}
+
+.translator .key-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.translator .key-row button {
+    min-height: 44px;
+    background: #2e2e2e;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.translator .key-row button:hover {
+    border-color: var(--accent-color);
+}
+
+.translator #playBtn {
+    color: #1b1b1b;
+}
+
+.translator #playBtn.playing {
+    background-color: #ef4444;
+    color: white;
+}
+
+.translator .sound-settings {
+    margin-bottom: 10px;
+}
